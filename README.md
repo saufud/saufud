@@ -41,7 +41,7 @@ Saya **Fullstack Developer** yang berfokus pada **backend engineering** dan **AI
 const saufud = {
   role: "Fullstack Developer",
   focus: ["Backend Engineering", "Fullstack", "AI Automation"],
-  stack: ["Next.js", "Node.js", "PHP"],
+  stack: ["Next.js", "Node.js", "PHP", "Go"],
   mindset: "Clean & Modular",
   learning: [
     "High Concurrency",
@@ -55,22 +55,34 @@ const saufud = {
 
 </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://skillicons.dev/icons?i=nextjs,nodejs,php,go&theme=dark" alt="Tech Stack" />
+    </td>
+  </tr>
 </table>
 
 <!-- ═══════════════ STATS ═══════════════ -->
 ## 📊 Statistik GitHub <sub>/ GitHub Stats</sub>
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=saufud&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=38bdf8&ring_color=22d3ee" alt="GitHub Stats" />
-  <img height="180" src="https://streak-stats.demolab.com?user=saufud&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=38bdf8&currStreakLabel=22d3ee" alt="GitHub Streak" />
+  <img width="100%" src="https://streak-stats.demolab.com?user=saufud&theme=tokyonight&hide_border=true&background=1a1b27&ring=22d3ee&fire=38bdf8&currStreakLabel=22d3ee" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saufud&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee" alt="Top Languages" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saufud&theme=tokyonight" alt="Profile Summary" />
-</div>
+<table width="100%">
+  <tr>
+    <td width="33%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saufud&theme=tokyonight" alt="GitHub Stats" /></td>
+    <td width="33%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saufud&theme=tokyonight" alt="Repos per Language" /></td>
+    <td width="33%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saufud&theme=tokyonight" alt="Most Commit Language" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" width="66%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saufud&theme=tokyonight" alt="Profile Summary" /></td>
+    <td width="33%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saufud&theme=tokyonight&utcOffset=7" alt="Productive Time (WIB)" /></td>
+  </tr>
+</table>
 
-<br />
+<!-- ═══════════════ ACTIVITY ═══════════════ -->
+## 📈 Aktivitas <sub>/ Activity</sub>
 
 <div align="center">
   <img width="98%" src="https://ghchart.rshah.org/22d3ee/saufud" alt="Contribution Graph" />
