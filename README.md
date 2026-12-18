@@ -81,7 +81,7 @@ const saufud = {
 
 <div align="center">
 
-Punya ide proyek, peluang kolaborasi, atau sekadar ingin ngobrol soal backend & AI?<br/>
+Punya ide proyek, peluang kolaborasi, atau sekadar ingin ngobrol ?<br/>
 **Jangan ragu untuk menghubungi saya!**
 
 <br />
