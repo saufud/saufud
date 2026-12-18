@@ -26,13 +26,13 @@
   <tr>
     <td width="58%" valign="top">
 
-Saya **Fullstack Developer** yang berfokus pada **backend engineering**.
+Saya **Fullstack Developer** yang berfokus pada **backend engineering** dan **AI automation**.
 
 > *"Turn complex workflows into simple, automated, and scalable systems."*
 
 - 🎓 **S1 Sistem Informasi** — Universitas Pamulang (UNPAM)
 - 📍 Serang, Banten, Indonesia 🇮🇩
-- 🗣️ Bahasa Indonesia 
+- 🗣️ Bahasa Indonesia
 
 </td>
     <td width="42%" valign="top">
@@ -40,7 +40,7 @@ Saya **Fullstack Developer** yang berfokus pada **backend engineering**.
 ```ts
 const saufud = {
   role: "Fullstack Developer",
-  focus: ["Fullstack"],
+  focus: ["Backend Engineering", "Fullstack", "AI Automation"],
   stack: ["Next.js", "Node.js", "PHP"],
   mindset: "Clean & Modular",
   learning: [
@@ -58,7 +58,7 @@ const saufud = {
 </table>
 
 <!-- ═══════════════ STATS ═══════════════ -->
-## 📊 GitHub Stats
+## 📊 Statistik GitHub <sub>/ GitHub Stats</sub>
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=saufud&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=38bdf8&ring_color=22d3ee" alt="GitHub Stats" />
@@ -77,11 +77,11 @@ const saufud = {
 </div>
 
 <!-- ═══════════════ CONTACT ═══════════════ -->
-## 📫 Mari Berkolaborasi
+## 📫 Mari Berkolaborasi <sub>/ Let's Collaborate</sub>
 
 <div align="center">
 
-Punya ide proyek, peluang kolaborasi, atau sekadar ingin ngobrol ?<br/>
+Punya ide proyek, peluang kolaborasi, atau sekadar ingin ngobrol?<br/>
 **Jangan ragu untuk menghubungi saya!**
 
 <br />
