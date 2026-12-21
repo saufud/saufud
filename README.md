@@ -155,7 +155,7 @@ Deskripsi singkat proyek kedua.<br /><br />
 </div>
 
 <!-- ═══════════════ CONTACT ═══════════════ -->
-## 📫 Mari Berkolaborasi <sub>/ Let's Collaborate</sub>
+## 📫 Mari Berkolaborasi dan berdiskusi <sub>/ Let's Collaborate</sub>
 
 <div align="center">
 
