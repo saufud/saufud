@@ -1,6 +1,6 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Saufud Alehan - Fullstack Developer, Backend Engineer, AI Automation" />
+  <img src="./assets/header.svg" width="100%" alt="Saufud Alehan - Fullstack Developer, Backend Engineer" />
 </div>
 
 <div align="center">
