@@ -31,7 +31,7 @@
   <tr>
     <td width="58%" valign="top">
 
-Saya **Fullstack Developer** yang berfokus pada **backend engineering** dan **AI automation**.
+Saya **Fullstack Developer** dan **backend engineering**.
 
 > *"Turn complex workflows into simple, automated, and scalable systems."*
 
