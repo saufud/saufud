@@ -159,7 +159,7 @@ Deskripsi singkat proyek kedua.<br /><br />
 
 <div align="center">
 
-Punya ide proyek, peluang kolaborasi, atau sekadar ingin ngobrol?<br/>
+Punya ide proyek, peluang kolaborasi<br/>
 **Jangan ragu untuk menghubungi saya!**
 
 <br />
