@@ -35,7 +35,7 @@ Saya **Fullstack Developer** dan **backend engineering**.
 
 > *"Turn complex workflows into simple, automated, and scalable systems."*
 
-- 🎓 **S1 Sistem Informasi** - Universitas Pamulang (UNPAM)
+- 🎓 **S1 Sistem Informasi** - Universitas Pamulang (UNPAM) PSDKU SERANG
 - 📍 Serang, Banten, Indonesia 🇮🇩
 - 🗣️ Bahasa Indonesia
 
